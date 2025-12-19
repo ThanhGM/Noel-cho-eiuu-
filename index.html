@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Noel cho người thương của tớ 🎁</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="music" src="assest/music/noel.mp3" loop></audio>
+
+<div class="top-line">✨✨✨✨✨ 🦌 🦌 🎅</div>
+<div class="tree left">🎄</div>
+<div class="tree right">🎄</div>
+<div class="snow" id="snow"></div>
+
+<!-- SCREEN 1 -->
+<section id="s1" class="screen active">
+  <div class="gift" id="gift">🎁</div>
+  <p>Em bé ơi, anh có món quà nè 🤍</p>
+</section>
+
+<!-- SCREEN 2 -->
+<section id="s2" class="screen">
+  <div class="photos">
+ <img src="assest/img/image1.jpeg">
+<img src="assest/img/image2.jpeg">
+  </div>
+  <button onclick="go3()">Xem tiếp nè 👉</button>
+</section>
+
+<!-- SCREEN 3 -->
+<section id="s3" class="screen">
+  <div class="card">
+    <h2>Noel của em bé 🎄</h2>
+    <p id="typeText"></p>
+    <p>Iuu Quyên 💗—Quang Thành</p>
+    <button onclick="openCard()">Tình cảm ở đây nè</button>
+  </div>
+</section>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay">
+  <div class="inner">
+    <span class="close" onclick="closeCard()">✖</span>
+    <h3>Gửi em bé 🎄</h3>
+    <p>
+      Noel năm nay anh không hứa thế giới sẽ dịu dàng,<br>
+      chỉ hứa là luôn bên em,<br>
+      khi em vui và cả lúc em buồn 🤍<br><br>
+      Mong là mỗi lần đọc lại những dòng này,<br>
+      em sẽ nhớ có một người<br>
+      luôn coi em là điều quý giá nhất 💫
+    </p>
+    <p>Yêu em💗— Quang Thành</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
